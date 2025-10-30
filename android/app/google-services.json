@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "601743072361",
+    "project_id": "ecobin-40ddf",
+    "storage_bucket": "ecobin-40ddf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:601743072361:android:44a8a1aedf94d25c5256f8",
+        "android_client_info": {
+          "package_name": "com.ecogreen.ecobin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "601743072361-hqg2jt50c0lce28tra993pgtj5rhecch.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ecogreen.ecobin",
+            "certificate_hash": "877c5f95e640efba427fffca2d26842be2c03149"
+          }
+        },
+        {
+          "client_id": "601743072361-bishd6h2aif7tj7i3e2qkb0j5s2ecmvk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-Y70T_Qn6jPkY4JJmhxFmVqQis6EHR84"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "601743072361-bishd6h2aif7tj7i3e2qkb0j5s2ecmvk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
